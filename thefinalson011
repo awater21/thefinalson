@@ -4,7 +4,7 @@ local TDS = loadstring(game:HttpGet("https://raw.githubusercontent.com/DuxiiT/au
 
 TDS:Loadout("Gatling Gun", "Hacker", "Trapper", "DJ Booth", "Turret")
 TDS:Mode("Frost")
-TDS:GameInfo("Lay By", {HiddenEnemies = true, Glass = true, ExplodingEnemies = true, Limitation = true, Committed = true, Quarantine = true})
+TDS:GameInfo("Lay By", {HiddenEnemies = true, ExplodingEnemies = true, Limitation = true, Committed = true, Quarantine = true})
 
 TDS:Place("Trapper", -2.531818389892578, 242.99996948242188, 235.96307373046875)
 TDS:Ready()
